@@ -25,6 +25,9 @@ kind = "infrastructure"
 [principals."default@BURG.FUDO.ORG"]
 kind = "infrastructure"
 
+[principals.homevideo]
+kind = "service"
+
 [principals."host/cogito-0.burg.fudo.org"]
 kind = "service"
 host = "cogito-0"
@@ -234,3 +237,12 @@ host = "thing-3"
 [principals."ssh/thing-4.burg.fudo.org"]
 kind = "service"
 host = "thing-4"
+
+[keytabs.homevideo]
+principals = [
+    "homevideo",
+]
+roles = [
+    "burg-homevideo",
+]
+note = "disc ripper: writes to burg desktop share"

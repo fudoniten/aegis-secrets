@@ -1,0 +1,9 @@
+hosts = [
+    "telly",
+]
+
+[placement."keytab:homevideo"]
+target = "/run/aegis/keytabs/homevideo"
+user = "homevideo"
+group = "homevideo"
+mode = "0400"
