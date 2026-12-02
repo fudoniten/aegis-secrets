@@ -7,3 +7,9 @@ target = "/run/aegis/keytabs/homevideo"
 user = "homevideo"
 group = "homevideo"
 mode = "0400"
+
+[placement."secret:homevideo-ingest-token"]
+target = "/run/aegis/homevideo/ingest-token"
+user = "homevideo"
+group = "homevideo"
+mode = "0400"
