@@ -489,6 +489,28 @@
       "endpoints": [],
       "localKey": false
     },
+    "xixi-ipad": {
+      "address": "10.100.7.11",
+      "groups": [
+        "site-thecitadel",
+        "domain-burg.fudo.org",
+        "laptop"
+      ],
+      "lighthouse": false,
+      "endpoints": [],
+      "localKey": true
+    },
+    "xixi-iphone": {
+      "address": "10.100.7.10",
+      "groups": [
+        "site-thecitadel",
+        "domain-burg.fudo.org",
+        "laptop"
+      ],
+      "lighthouse": false,
+      "endpoints": [],
+      "localKey": true
+    },
     "zbox": {
       "address": "10.100.10.15",
       "groups": [
