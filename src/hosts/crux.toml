@@ -1,0 +1,8 @@
+services = [
+    "host",
+    "ssh",
+]
+filesystem_keys = []
+age_pubkey = "age1xasgd0my60wyxc3s507upjuepw3u76uut3589n5d3qmlalhjz5kqzja8xx"
+
+[extra_secrets]
