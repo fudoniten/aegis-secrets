@@ -9,11 +9,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795495087,
-        "narHash": "sha256-o8LMXM3h6wJellw4nXq/V1vhREJzNiHufnKD0BT5OUg=",
+        "lastModified": 1796285668,
+        "narHash": "sha256-PoYxqSGVPEa1svrKHwxIKJsXnYefUwm6EwROB+371lA=",
         "owner": "fudoniten",
         "repo": "aegis-tools-system",
-        "rev": "09baf280e535198134adc1cac52219b68225f603",
+        "rev": "9f63aa2ba0617203e09142c3b940553290a6082e",
         "type": "github"
       },
       "original": {
@@ -384,11 +384,11 @@
     },
     "nixpkgs_4": {
       "locked": {
-        "lastModified": 1795258312,
-        "narHash": "sha256-IEuDsf80ubivfpidbRsIm30HVo7PZIdZt1stRsbaY4Y=",
+        "lastModified": 1796214477,
+        "narHash": "sha256-3bA0YD6HvigPzB3zsjIM2Q7KxflxFDV/+CqQG3n7F08=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "94c3211b0ee8ba969a3f12eb4aff8ba0f72971dd",
+        "rev": "02c2b5b48355961ddce5bb2b7d5dd1a56449ed65",
         "type": "github"
       },
       "original": {
