@@ -1,0 +1,9 @@
+hosts = [
+    "forge",
+]
+
+[placement."secret:github-read-token"]
+target = "/run/deploy/github-read-token"
+user = "deploy"
+group = "deploy"
+mode = "0400"
