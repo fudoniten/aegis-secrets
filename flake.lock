@@ -271,11 +271,11 @@
         "nixpkgs": "nixpkgs_3"
       },
       "locked": {
-        "lastModified": 1796270169,
-        "narHash": "sha256-RsVQyB7OGfSzh26pFtJFDyg3VysNwVooUciOfpaicTo=",
+        "lastModified": 1796879457,
+        "narHash": "sha256-4g1cYz2yZfBrzSNRoTFj165dxg4C9xg68L5NpAgBLzw=",
         "ref": "refs/heads/master",
-        "rev": "bd1284a961e907991b451ee6d23f636627dde1d9",
-        "revCount": 541,
+        "rev": "34aa17c9491dc7a86c8b16f2af14aa719af587a5",
+        "revCount": 545,
         "type": "git",
         "url": "ssh://git@github.com/fudoniten/fudo-entities"
       },
@@ -384,11 +384,11 @@
     },
     "nixpkgs_4": {
       "locked": {
-        "lastModified": 1796214477,
-        "narHash": "sha256-3bA0YD6HvigPzB3zsjIM2Q7KxflxFDV/+CqQG3n7F08=",
+        "lastModified": 1796799557,
+        "narHash": "sha256-rrW2cA6jM5VYd2NOOsqf+MhcY+SbEPWKqzGN5HQ7pIY=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "02c2b5b48355961ddce5bb2b7d5dd1a56449ed65",
+        "rev": "1a679097240bd2402722c2ee3340320ee9b770c5",
         "type": "github"
       },
       "original": {
