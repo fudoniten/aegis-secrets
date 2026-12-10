@@ -1,0 +1,6 @@
+hosts = [
+    "arx",
+]
+
+[placement."secret:kaneo.env"]
+target = "/run/kaneo/env"
