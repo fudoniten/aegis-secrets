@@ -1,0 +1,9 @@
+hosts = [
+    "arx",
+]
+
+[placement."secret:factorio-mcp-token"]
+target = "/run/factorio/mcp-token"
+
+[placement."secret:factorio-rconpw"]
+target = "/run/factorio/rconpw"
