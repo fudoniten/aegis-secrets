@@ -3,7 +3,7 @@ hosts = [
 ]
 
 [placement."secret:factorio-mcp-token"]
-target = "/run/factorio/mcp-token"
+target = "/run/factorio-mcp/mcp.token"
 
 [placement."secret:factorio-rconpw"]
-target = "/run/factorio/rconpw"
+target = "/run/factorio-mcp/rconpw"
