@@ -9,11 +9,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796285668,
-        "narHash": "sha256-PoYxqSGVPEa1svrKHwxIKJsXnYefUwm6EwROB+371lA=",
+        "lastModified": 1796881901,
+        "narHash": "sha256-2qwRmTDCZgn55DIMvmmw3na2F6eAz9LTsEfRpdjNtfw=",
         "owner": "fudoniten",
         "repo": "aegis-tools-system",
-        "rev": "9f63aa2ba0617203e09142c3b940553290a6082e",
+        "rev": "1887d4d9283f9a0f6362ea62f8075f0d6fe927c8",
         "type": "github"
       },
       "original": {
