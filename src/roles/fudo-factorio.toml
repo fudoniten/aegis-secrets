@@ -2,6 +2,9 @@ hosts = [
     "arx",
 ]
 
+[placement."secret:factorio-camera"]
+target = "/run/factorio-mcp/camera-login"
+
 [placement."secret:factorio-mcp-token"]
 target = "/run/factorio-mcp/mcp.token"
 
