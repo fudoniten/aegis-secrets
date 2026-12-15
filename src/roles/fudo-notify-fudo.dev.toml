@@ -1,3 +1,15 @@
 hosts = [
     "crux",
 ]
+
+[placement."secret:fudo.dev.ntfy-token"]
+target = "/run/fudo-notify/token"
+user = "root"
+group = "fudo-notify"
+mode = "0440"
+
+[placement."secret:fudo.dev.ntfy-topic"]
+target = "/run/fudo-notify/topic"
+user = "root"
+group = "fudo-notify"
+mode = "0440"

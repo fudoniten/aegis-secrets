@@ -4,7 +4,7 @@ services = [
     "nfs",
 ]
 filesystem_keys = []
-age_pubkey = "age1xdvpnrnw3a0rexzg46522wdrj5ee5druk0dnhjr20x4wr8yssqgsmy2x7m"
+age_pubkey = "age1yznks803gc4c49jvnz9ak5l0nrpzudyx3f2qgcyhxtr60jvyte0sek0w0e"
 
 [extra_secrets]
 
