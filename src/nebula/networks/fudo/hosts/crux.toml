@@ -1,7 +1,6 @@
 address = "10.100.7.6"
 groups = [
-    "site-thecitadel",
-    "domain-burg.fudo.org",
+    "site-mobile",
+    "domain-fudo.dev",
     "laptop",
 ]
-local_key = true
