@@ -76,13 +76,13 @@
     "crux": {
       "address": "10.100.7.6",
       "groups": [
-        "site-thecitadel",
-        "domain-burg.fudo.org",
+        "site-mobile",
+        "domain-fudo.dev",
         "laptop"
       ],
       "lighthouse": false,
       "endpoints": [],
-      "localKey": true
+      "localKey": false
     },
     "fimbria": {
       "address": "10.100.10.1",
