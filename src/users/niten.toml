@@ -4,3 +4,8 @@ hosts = [
 repo_url = "git@github.com:fudoniten/niten-secrets.git"
 public_key = "age103cqej9k56u8t5q9wxckw897ydvv6wafd0hvgyt7kvquyagvzpfqv3vehc"
 pulled_commit = "c651ab94505d2002ea7325506114a14ebb5239d3"
+ssh_key_hosts = [
+    "crux",
+    "jazz",
+    "system7",
+]
